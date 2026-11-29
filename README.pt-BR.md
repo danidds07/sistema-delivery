@@ -2,6 +2,10 @@
 
 # Sistema de Delivery
 
+<p><img alt="Java" src="https://img.shields.io/badge/language-Java-ED8B00?style=flat-square&labelColor=1B2632&logo=openjdk&logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/database-SQLite-003B57?style=flat-square&labelColor=1B2632&logo=sqlite&logoColor=white"> <img alt="Swing" src="https://img.shields.io/badge/GUI-Swing-3767A8?style=flat-square&labelColor=1B2632"> <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8A6A3F?style=flat-square&labelColor=1B2632"></a></p>
+
+**Pedidos de delivery em Java**: terminal e interface Swing sobre o mesmo banco SQLite.
+
 Sistema de gerenciamento de pedidos de delivery em Java, feito para a disciplina de
 Programação Orientada a Objetos da faculdade. Tem duas formas de uso: uma interface de
 linha de comando e uma interface gráfica, as duas conversando com o mesmo banco de
@@ -82,4 +86,4 @@ memória.
 
 ## Autor
 
-Desenvolvido por Daniel Augusto Silva.
+Desenvolvido por [Daniel Augusto Silva](https://github.com/danidds07).

@@ -2,6 +2,10 @@
 
 # Food Delivery System
 
+<p><img alt="Java" src="https://img.shields.io/badge/language-Java-ED8B00?style=flat-square&labelColor=1B2632&logo=openjdk&logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/database-SQLite-003B57?style=flat-square&labelColor=1B2632&logo=sqlite&logoColor=white"> <img alt="Swing" src="https://img.shields.io/badge/GUI-Swing-3767A8?style=flat-square&labelColor=1B2632"> <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8A6A3F?style=flat-square&labelColor=1B2632"></a></p>
+
+**Food delivery orders in Java**: a CLI and a Swing GUI over the same SQLite database.
+
 A food delivery order management system in Java, built for my university Object-Oriented Programming course. It can be used in two ways: a command-line interface and a graphical interface, both talking to the same SQLite database.
 
 ## What it does
@@ -75,4 +79,4 @@ Built for my university Object-Oriented Programming course, as an exercise in mo
 
 ## Author
 
-Developed by Daniel Augusto Silva.
+Developed by [Daniel Augusto Silva](https://github.com/danidds07).
