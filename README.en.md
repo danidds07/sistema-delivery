@@ -1,34 +1,27 @@
 [Português](README.md) | **English**
 
-# Food Delivery System
+# Delivery System
 
 <p><img alt="Java" src="https://img.shields.io/badge/language-Java-ED8B00?style=flat-square&labelColor=1B2632&logo=openjdk&logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/database-SQLite-003B57?style=flat-square&labelColor=1B2632&logo=sqlite&logoColor=white"> <img alt="Swing" src="https://img.shields.io/badge/GUI-Swing-3767A8?style=flat-square&labelColor=1B2632"> <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8A6A3F?style=flat-square&labelColor=1B2632"></a></p>
 
-**Food delivery orders in Java**: a CLI and a Swing GUI over the same SQLite database.
+Built this system for the Object-Oriented Programming course, between March and April 2026. It simulates a delivery app with customers, restaurants with menus, couriers and orders with several items. It started as a terminal app; later I added the Swing interface on top of the same business rules and the same SQLite database.
 
-A food delivery order management system in Java, built for my university Object-Oriented Programming course. It can be used in two ways: a command-line interface and a graphical interface, both talking to the same SQLite database.
+## What you can do
 
-## What it does
+- register customers, restaurants (with their menu items) and couriers;
+- build orders with several items from a restaurant's menu;
+- get a free courier assigned to each order automatically;
+- follow the order status: `REALIZADO`, `EM_PREPARO`, `EM_ENTREGA` and `ENTREGUE`;
+- list orders with all their details;
+- do all of this from the terminal or from the GUI.
 
-- registers customers, restaurants (with menu items) and delivery drivers;
-- creates orders with multiple items from a restaurant's menu;
-- automatically assigns an available delivery driver;
-- tracks and updates order status (`REALIZADO`, `EM_PREPARO`, `EM_ENTREGA`, `ENTREGUE`, meaning placed, preparing, out for delivery and delivered);
-- lists orders with all their details;
-- works the same from the terminal or the graphical interface.
+Modeled the classes with inheritance, abstract classes and enums and stored everything in SQLite through JDBC, so the data is still there after the program closes.
 
-The project started as a CLI application and later gained the graphical interface, keeping the same business logic behind it.
-
-## Tech stack
-
-- Java
-- Object-Oriented Programming (inheritance, encapsulation, abstract classes, enums)
-- SQLite via JDBC for persistence
-- Command-line interface (CLI) and graphical interface (GUI)
+Tech: Java | OOP | SQLite | JDBC | Swing
 
 ## How to run
 
-This project uses SQLite via JDBC. Before running it, download the SQLite JDBC driver (`sqlite-jdbc-3.45.3.0.jar`) and place it in the `lib/` folder.
+First download the SQLite JDBC driver (`sqlite-jdbc-3.45.3.0.jar`) and put it in the `lib/` folder.
 
 **Windows**
 ```powershell
@@ -42,9 +35,10 @@ javac -cp "lib/sqlite-jdbc-3.45.3.0.jar:src" -d bin $(find src -name "*.java")
 java -cp "bin:lib/sqlite-jdbc-3.45.3.0.jar" Main
 ```
 
-The `delivery.db` file is created automatically on the first run.
+`delivery.db` is created on the first run.
 
-## Project structure
+## Structure
+
 ```text
 food-delivery-system/
 |-- lib/
@@ -73,10 +67,4 @@ food-delivery-system/
 `-- README.md
 ```
 
-## Academic context
-
-Built for my university Object-Oriented Programming course, as an exercise in modeling with inheritance, encapsulation and persistent (non in-memory) data.
-
-## Author
-
-Developed by [Daniel Augusto Silva](https://github.com/danidds07).
+Made by [Daniel Augusto Silva](https://github.com/danidds07).
