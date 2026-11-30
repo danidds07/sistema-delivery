@@ -4,36 +4,24 @@
 
 <p><img alt="Java" src="https://img.shields.io/badge/language-Java-ED8B00?style=flat-square&labelColor=1B2632&logo=openjdk&logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/database-SQLite-003B57?style=flat-square&labelColor=1B2632&logo=sqlite&logoColor=white"> <img alt="Swing" src="https://img.shields.io/badge/GUI-Swing-3767A8?style=flat-square&labelColor=1B2632"> <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8A6A3F?style=flat-square&labelColor=1B2632"></a></p>
 
-**Pedidos de delivery em Java**: terminal e interface Swing sobre o mesmo banco SQLite.
-
-Sistema de gerenciamento de pedidos de delivery em Java, feito para a disciplina de
-Programação Orientada a Objetos da faculdade. Tem duas formas de uso: uma interface de
-linha de comando e uma interface gráfica, as duas conversando com o mesmo banco de
-dados SQLite.
+Fiz este sistema para a disciplina de Programação Orientada a Objetos, entre março e abril de 2026. Ele simula um app de delivery com clientes, restaurantes com cardápio, entregadores e pedidos com vários itens. Começou só no terminal; depois acrescentei a interface gráfica em Swing, usando a mesma regra de negócio e o mesmo banco SQLite.
 
 ## O que dá para fazer
 
-- cadastrar clientes, restaurantes (com itens de cardápio) e entregadores;
-- criar pedidos com múltiplos itens a partir do cardápio de um restaurante;
-- atribuir um entregador disponível automaticamente;
-- acompanhar e atualizar o status de um pedido (`REALIZADO`, `EM_PREPARO`, `EM_ENTREGA`, `ENTREGUE`);
-- listar pedidos com todos os detalhes;
-- usar tudo isso tanto pelo terminal quanto pela interface gráfica.
+- cadastrar clientes, restaurantes (com os itens do cardápio) e entregadores;
+- montar pedidos com vários itens a partir do cardápio de um restaurante;
+- receber um entregador livre automaticamente em cada pedido;
+- acompanhar o status do pedido: `REALIZADO`, `EM_PREPARO`, `EM_ENTREGA` e `ENTREGUE`;
+- listar os pedidos com todos os detalhes;
+- usar tudo isso pelo terminal ou pela interface gráfica.
 
-O projeto começou como uma aplicação CLI e depois ganhou a interface gráfica, mantendo
-a mesma lógica de negócio por trás.
+Modelei as classes com herança, classes abstratas e enums e guardei tudo no SQLite via JDBC, então os dados continuam lá quando o programa fecha.
 
-## Tecnologias
+Tecnologias: Java | POO | SQLite | JDBC | Swing
 
-- Java
-- Programação Orientada a Objetos (herança, encapsulamento, classes abstratas, enums)
-- SQLite via JDBC, para persistência
-- Interface via terminal (CLI) e interface gráfica (GUI)
+## Como rodar
 
-## Como executar
-
-Este projeto usa SQLite via JDBC. Antes de rodar, baixe o driver JDBC do SQLite
-(`sqlite-jdbc-3.45.3.0.jar`) e coloque dentro da pasta `lib/`.
+Antes, baixe o driver JDBC do SQLite (`sqlite-jdbc-3.45.3.0.jar`) e coloque na pasta `lib/`.
 
 **Windows**
 ```powershell
@@ -47,9 +35,10 @@ javac -cp "lib/sqlite-jdbc-3.45.3.0.jar:src" -d bin $(find src -name "*.java")
 java -cp "bin:lib/sqlite-jdbc-3.45.3.0.jar" Main
 ```
 
-O arquivo `delivery.db` é criado automaticamente na primeira execução.
+O `delivery.db` é criado na primeira execução.
 
-## Estrutura do projeto
+## Estrutura
+
 ```text
 food-delivery-system/
 |-- lib/
@@ -78,12 +67,4 @@ food-delivery-system/
 `-- README.md
 ```
 
-## Contexto acadêmico
-
-Feito para a disciplina de Programação Orientada a Objetos da faculdade, como
-exercício de modelagem com herança, encapsulamento e persistência de dados fora de
-memória.
-
-## Autor
-
-Desenvolvido por [Daniel Augusto Silva](https://github.com/danidds07).
+Feito por [Daniel Augusto Silva](https://github.com/danidds07).
