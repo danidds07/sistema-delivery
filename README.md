@@ -1,34 +1,39 @@
-**English** | [Português](README.pt-BR.md)
+**Português** | [English](README.en.md)
 
-# Food Delivery System
+# Sistema de Delivery
 
 <p><img alt="Java" src="https://img.shields.io/badge/language-Java-ED8B00?style=flat-square&labelColor=1B2632&logo=openjdk&logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/database-SQLite-003B57?style=flat-square&labelColor=1B2632&logo=sqlite&logoColor=white"> <img alt="Swing" src="https://img.shields.io/badge/GUI-Swing-3767A8?style=flat-square&labelColor=1B2632"> <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8A6A3F?style=flat-square&labelColor=1B2632"></a></p>
 
-**Food delivery orders in Java**: a CLI and a Swing GUI over the same SQLite database.
+**Pedidos de delivery em Java**: terminal e interface Swing sobre o mesmo banco SQLite.
 
-A food delivery order management system in Java, built for my university Object-Oriented Programming course. It can be used in two ways: a command-line interface and a graphical interface, both talking to the same SQLite database.
+Sistema de gerenciamento de pedidos de delivery em Java, feito para a disciplina de
+Programação Orientada a Objetos da faculdade. Tem duas formas de uso: uma interface de
+linha de comando e uma interface gráfica, as duas conversando com o mesmo banco de
+dados SQLite.
 
-## What it does
+## O que dá para fazer
 
-- registers customers, restaurants (with menu items) and delivery drivers;
-- creates orders with multiple items from a restaurant's menu;
-- automatically assigns an available delivery driver;
-- tracks and updates order status (`REALIZADO`, `EM_PREPARO`, `EM_ENTREGA`, `ENTREGUE`, meaning placed, preparing, out for delivery and delivered);
-- lists orders with all their details;
-- works the same from the terminal or the graphical interface.
+- cadastrar clientes, restaurantes (com itens de cardápio) e entregadores;
+- criar pedidos com múltiplos itens a partir do cardápio de um restaurante;
+- atribuir um entregador disponível automaticamente;
+- acompanhar e atualizar o status de um pedido (`REALIZADO`, `EM_PREPARO`, `EM_ENTREGA`, `ENTREGUE`);
+- listar pedidos com todos os detalhes;
+- usar tudo isso tanto pelo terminal quanto pela interface gráfica.
 
-The project started as a CLI application and later gained the graphical interface, keeping the same business logic behind it.
+O projeto começou como uma aplicação CLI e depois ganhou a interface gráfica, mantendo
+a mesma lógica de negócio por trás.
 
-## Tech stack
+## Tecnologias
 
 - Java
-- Object-Oriented Programming (inheritance, encapsulation, abstract classes, enums)
-- SQLite via JDBC for persistence
-- Command-line interface (CLI) and graphical interface (GUI)
+- Programação Orientada a Objetos (herança, encapsulamento, classes abstratas, enums)
+- SQLite via JDBC, para persistência
+- Interface via terminal (CLI) e interface gráfica (GUI)
 
-## How to run
+## Como executar
 
-This project uses SQLite via JDBC. Before running it, download the SQLite JDBC driver (`sqlite-jdbc-3.45.3.0.jar`) and place it in the `lib/` folder.
+Este projeto usa SQLite via JDBC. Antes de rodar, baixe o driver JDBC do SQLite
+(`sqlite-jdbc-3.45.3.0.jar`) e coloque dentro da pasta `lib/`.
 
 **Windows**
 ```powershell
@@ -42,9 +47,9 @@ javac -cp "lib/sqlite-jdbc-3.45.3.0.jar:src" -d bin $(find src -name "*.java")
 java -cp "bin:lib/sqlite-jdbc-3.45.3.0.jar" Main
 ```
 
-The `delivery.db` file is created automatically on the first run.
+O arquivo `delivery.db` é criado automaticamente na primeira execução.
 
-## Project structure
+## Estrutura do projeto
 ```text
 food-delivery-system/
 |-- lib/
@@ -67,16 +72,18 @@ food-delivery-system/
 |   |   `-- AppSystem.java
 |   `-- users/
 |       `-- User.java
-|-- bin/               # compiled files
+|-- bin/               # arquivos compilados
 |-- delivery.db
 |-- COMO_RODAR.txt
 `-- README.md
 ```
 
-## Academic context
+## Contexto acadêmico
 
-Built for my university Object-Oriented Programming course, as an exercise in modeling with inheritance, encapsulation and persistent (non in-memory) data.
+Feito para a disciplina de Programação Orientada a Objetos da faculdade, como
+exercício de modelagem com herança, encapsulamento e persistência de dados fora de
+memória.
 
-## Author
+## Autor
 
-Developed by [Daniel Augusto Silva](https://github.com/danidds07).
+Desenvolvido por [Daniel Augusto Silva](https://github.com/danidds07).
